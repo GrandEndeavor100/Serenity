@@ -90,7 +90,7 @@
                 "cost": 1,
                 "requiredTech": "Pottery",
 "uniqueName":"Verdure", 
-"uniques": ["[This Unit] heals [70] HP <upon turn end>","[Target Unit] takes [20] damage <upon turn end>",  "Add [Forest] to this tile <upon entering a tile> <in [Land] tiles>"],
+"uniques": ["[This Unit] heals [70] HP <upon turn end>","[Target Unit] takes [20] damage <upon turn end>","Turn this tile into a [Forest] tile <upon entering a [Land] tile>"],
 "attackSound": "nonmetalhit",
         "civilopediaText": [
                         {"text": " A constant growing plant creature. Can heal it's full health in one turn. To destroy one must kill it with a single strike. Can poison it's target by 2 damage every turn."}
