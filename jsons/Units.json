@@ -157,6 +157,8 @@
     "movement": 100,
     "cost": 1,
     "requiredTech": "Agriculture",
+"uniqueName":"bananaseed", 
+"uniques": ["Add [Banana] to this tile"],
     "civilopediaText": [
         {
             "text": "A specialized civilian unit that can establish bananas plantations. When used, the Fruit Farmer will plant a banana seed and is consumed in the process."
