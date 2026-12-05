@@ -46,7 +46,7 @@
                 "cost": 1,
                 "requiredTech": "Pottery",
 "uniqueName":"MakeChange", 
-"uniques": ["Turn this tile into a [Forest] tile <by consuming this unit>","Turn this tile into a [Jungle] tile <by consuming this unit>","Turn this tile into a [Oasis] tile <by consuming this unit>","Add [Bananas] to this tile <for [1] movement>"],
+"uniques": ["Turn this tile into a [Forest] tile <by consuming this unit>","Turn this tile into a [Jungle] tile <by consuming this unit>","Turn this tile into a [Coast] tile <by consuming this unit>","Turn this tile into a [Ocean] tile <by consuming this unit>","Turn this tile into a [Atoll] tile <by consuming this unit>","Add [Bananas] to this tile <for [1] movement>"],
         "civilopediaText": [
                         {"text": " Perform terraformation. This unit can grow forest in a  tile that can have forests.Can also plant banana fruits."}
                 ]
@@ -123,7 +123,7 @@
                 "cost": 1,
                 "requiredTech": "Agriculture",
 "uniqueName":"TotalDestroyer", 
-"uniques": ["[Target Unit] is destroyed <upon damaging a [Target] unit> <after which this unit is consumed>"],
+"uniques": ["[Target Unit] is destroyed <upon damaging a [Target] unit> <after which this unit is consumed>",   "Cannot be built by [Barbarians]"],
 "attackSound": "nonmetalhit",
         "civilopediaText": [
                         {"text": "Can destroy totally units."}
@@ -133,10 +133,10 @@
 
                 "name": "Ascendant",
               "unitType": "Archery",
-		"movement": 6,
+		"movement": 10,
 		"strength": 150,
 		"rangedStrength": 150,
-		"range": 5,
+		"range": 9,
                 "cost": 1,
                 "requiredTech": "Pottery",
 "uniques": ["May capture killed [Wounded] units"],
