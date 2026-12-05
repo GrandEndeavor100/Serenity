@@ -103,7 +103,7 @@
                 "movement": 60,
 "strength":780,
                 "cost": 1,
-                "requiredTech": "Agriculture",
+                "requiredTech": "Radar",
 "uniqueName":"TotalDestroyer", 
 "uniques": ["[Target Unit] is destroyed <upon damaging a [Target] unit> <after which this unit is consumed>",   "Never appears as a Barbarian unit"],
 "attackSound": "nonmetalhit",
