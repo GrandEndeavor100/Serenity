@@ -96,24 +96,6 @@
                         {"text": " A constant growing plant creature. Can heal it's full health in one turn. To destroy one must kill it with a single strike. Can poison it's target by 2 damage every turn."}
                 ]
 },
-{
-    "name": "Pomologist",
-    "unitType": "Civilian",
-    "movement": 100,
-    "cost": 1,
-    "requiredTech": "Agriculture",
-"uniqueName":"bananaseed", 
-"uniques": [
-    "Add [Bananas] to this tile <for [1] movement>"
-]
-,
-
-    "civilopediaText": [
-        {
-            "text": "A specialized civilian unit that can establish bananas plantations. When used, the Fruit Farmer will plant a banana seed and is consumed in the process."
-        }
-    ]
-},
  {
 
                 "name": "End Orb",
@@ -123,7 +105,7 @@
                 "cost": 1,
                 "requiredTech": "Agriculture",
 "uniqueName":"TotalDestroyer", 
-"uniques": ["[Target Unit] is destroyed <upon damaging a [Target] unit> <after which this unit is consumed>",   "Cannot be built by [Barbarians]"],
+"uniques": ["[Target Unit] is destroyed <upon damaging a [Target] unit> <after which this unit is consumed>","Cannot be built by [Barbarians]"],
 "attackSound": "nonmetalhit",
         "civilopediaText": [
                         {"text": "Can destroy totally units."}
@@ -142,22 +124,8 @@
 "uniques": ["May capture killed [Wounded] units"],
 "attackSound": "nonmetalhit",
         "civilopediaText": [
-                        {"text": "Can disable moves of target unit by two turns using illusionary spells.Test."}
+                        {"text": "Can capture enemy units after destroying it."}
                 ]
-},
-{
-
-                "name": "Acolyte",
-                "unitType": "Civilian",
-                "movement": 100,
-                "cost": 1,
-                "requiredTech": "Archery",
-"uniqueName":"MakeChange", 
-"uniques": ["Turn this tile into a [Coast] tile <by consuming this unit>","Turn this tile into a [Ocean] tile <by consuming this unit>","Turn this tile into a [Atoll] tile <by consuming this unit>"],
-        "civilopediaText": [
-                        {"text": " Perform terraformation. Can place coastal ,ocean or atoll tiles on a given tile."}
-                ]
-},
-       
+}
 	
 ]
