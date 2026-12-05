@@ -105,7 +105,7 @@
                 "cost": 1,
                 "requiredTech": "Agriculture",
 "uniqueName":"TotalDestroyer", 
-"uniques": ["[Target Unit] is destroyed <upon damaging a [Target] unit> <after which this unit is consumed>","Cannot be built by [Barbarians]"],
+"uniques": ["[Target Unit] is destroyed <upon damaging a [Target] unit> <after which this unit is consumed>",   "Never appears as a Barbarian unit"],
 "attackSound": "nonmetalhit",
         "civilopediaText": [
                         {"text": "Can destroy totally units."}
