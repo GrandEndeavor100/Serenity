@@ -145,7 +145,7 @@
     "requiredTech": "Agriculture",
 "uniqueName":"bananaseed", 
 "uniques": [
-    "Add [Bananas] to this tile <costs [1] [Movement]>"
+    "Add [Bananas] to this tile <for [1] movement>"
 ]
 ,
 
