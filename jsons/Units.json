@@ -173,9 +173,11 @@
  {
 
                 "name": "Ascendant",
-                "unitType": "Sword",
-                "movement": 100,
-"strength":100,
+              "unitType": "Archery",
+		"movement": 6,
+		"strength": 150,
+		"rangedStrength": 150,
+		"range": 5,
                 "cost": 1,
                 "requiredTech": "Pottery",
 "uniques": ["May capture killed [Wounded] units"],
