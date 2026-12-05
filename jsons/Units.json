@@ -121,7 +121,7 @@
 		"range": 9,
                 "cost": 1,
                 "requiredTech": "Pottery",
-"uniques": ["May capture killed [Wounded] units"],
+"uniques": ["May capture killed [All] units"],
 "attackSound": "nonmetalhit",
         "civilopediaText": [
                         {"text": "Can capture enemy units after destroying it."}
