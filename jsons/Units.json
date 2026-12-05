@@ -13,42 +13,16 @@
 		"attackSound": "phasers"
 	},
 	{
-		
-		"name": "Elemental",
-		"unitType": "Sword",
-		"movement": 3,
-		"strength": 10,
-		"cost": 10,
-		"requiredTech": "Pottery",
-		"attackSound": "nonmetalhit",
-        "civilopediaText": [
-			{"text": "This unit is the base mage. Can manipulate natural elements for attacks."}
-		]
-	},
-	{
-		"name": "AntiMatter Core",
-		"unitType": "Missile",
-		"movement": 1,
-		"strength": 4000,
-		"rangedStrength": 4000,
-		"range": 2,
-		"cost": 1,
-		"requiredTech": "Advanced Ballistics",
-		"uniques": ["Nuclear weapon of Strength [10]",
-			"Blast radius [20]"],
-		"attackSound": "nuke"
-	},
-	{
 		"name": "Quantum Core",
 		"unitType": "Missile",
 		"movement": 1,
 		"strength": 5000,
 		"rangedStrength": 5000,
-		"range": 2,
+		"range": 10,
 		"cost": 1,
 		"requiredTech": "Advanced Ballistics",
 		"uniques": ["Nuclear weapon of Strength [2]",
-			"Blast radius [6]"],
+			"Blast radius [2]"],
 		"attackSound": "nuke"
 	},
         {
@@ -72,9 +46,9 @@
                 "cost": 1,
                 "requiredTech": "Pottery",
 "uniqueName":"MakeChange", 
-"uniques": ["Turn this tile into a [Forest] tile <by consuming this unit>","Turn this tile into a [Jungle] tile <by consuming this unit>","Turn this tile into a [Oasis] tile <by consuming this unit>"],
+"uniques": ["Turn this tile into a [Forest] tile <by consuming this unit>","Turn this tile into a [Jungle] tile <by consuming this unit>","Turn this tile into a [Oasis] tile <by consuming this unit>","Add [Bananas] to this tile <for [1] movement>"],
         "civilopediaText": [
-                        {"text": " Perform terraformation. This unit can grow forest in a  tile that can have forests."}
+                        {"text": " Perform terraformation. This unit can grow forest in a  tile that can have forests.Can also plant banana fruits."}
                 ]
 },
 {
@@ -116,25 +90,10 @@
                 "cost": 1,
                 "requiredTech": "Pottery",
 "uniqueName":"Verdure", 
-"uniques": ["[This Unit] heals [70] HP <upon turn end>","[Target Unit] takes [20] damage <upon turn end>"],
+"uniques": ["[This Unit] heals [70] HP <upon turn end>","[Target Unit] takes [20] damage <upon turn end>",  "Add [Forest] to this tile <upon entering a tile> <in [Land] tiles>"],
 "attackSound": "nonmetalhit",
         "civilopediaText": [
                         {"text": " A constant growing plant creature. Can heal it's full health in one turn. To destroy one must kill it with a single strike. Can poison it's target by 2 damage every turn."}
-                ]
-},
- {
-
-                "name": "Illusionist",
-                "unitType": "Sword",
-                "movement": 100,
-"strength":6,
-                "cost": 1,
-                "requiredTech": "Pottery",
-"uniqueName":"MoveHunter", 
-"uniques": ["[This Unit] gains [2] movement <upon damaging a [Target Unit] unit> <[3] times>"],
-"attackSound": "nonmetalhit",
-        "civilopediaText": [
-                        {"text": "Can disable moves of target unit by two turns using illusionary spells."}
                 ]
 },
 {
