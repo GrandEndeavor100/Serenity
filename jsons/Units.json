@@ -160,7 +160,7 @@
                 "name": "End Orb",
                 "unitType": "Sword",
                 "movement": 60,
-"strength":6,
+"strength":780,
                 "cost": 1,
                 "requiredTech": "Agriculture",
 "uniqueName":"TotalDestroyer", 
