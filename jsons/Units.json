@@ -135,11 +135,11 @@
 {
 	"name": "Disabler",
 	"unitType": "Archery",
-	"movement": 4,
+	"movement": 60,
 	"strength": 10,
 	"rangedStrength": 5,
 	"range": 2,
-	"cost": 50,
+	"cost": 1,
 	"requiredTech": "Radar",
 	"uniques": [
 		"[Target Unit] gains the [Disabled] promotion <upon damaging a [All] unit>",
