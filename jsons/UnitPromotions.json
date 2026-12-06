@@ -3,7 +3,7 @@
 		"name": "Disabled",
 		"uniques": [
 			"Cannot attack",
-			"[This Unit] loses the [Disabled] promotion <after [2] turns>"
+	"Timed: [2] turns"
 		],
 		"unitTypes": [
 			"Sword",
