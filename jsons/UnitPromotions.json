@@ -1,10 +1,9 @@
 [
 	{
-		"name": "Disarmed",
+		"name": "Disabled",
 		"uniques": [
 			"Cannot attack",
-			"[This Unit] loses the [Disarmed] promotion <after [2] turns>",
-			"[This Unit] loses the [Disarmed] promotion <upon healing>"
+			"[This Unit] loses the [Disabled] promotion <after [2] turns>"
 		],
 		"unitTypes": [
 			"Sword",
@@ -17,7 +16,7 @@
 			"Ranged Water"
 		],
 		"civilopediaText": [
-			{"text": "Cannot initiate attacks. Wears off after 2 turns or upon healing."}
+			{"text": "Cannot initiate attacks. Wears off after 2 turns"}
 		]
 	}
 ]
