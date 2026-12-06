@@ -143,8 +143,7 @@
 	"requiredTech": "Radar",
 	"uniques": [
 		"[Target Unit] gains the [Disabled] promotion <upon damaging a [All] unit>",
-		"Unable to capture cities",
-		"Never appears as a Barbarian unit"
+		"Unable to capture cities"
 	],
 	"attackSound": "nonmetalhit",
 	"civilopediaText": [
