@@ -6,14 +6,6 @@
 		"Cannot be chosen as a normal promotion"
 		],
 		"unitTypes": [
-			"Sword",
-			"Archery",
-			"Mounted",
-			"Siege",
-			"Gunpowder",
-			"Armored",
-			"Melee Water",
-			"Ranged Water"
 		],
 		"civilopediaText": [
 			{"text": "Cannot initiate attacks. Wears off after 2 turns"}
