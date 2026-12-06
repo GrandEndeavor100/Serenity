@@ -98,13 +98,16 @@
 },
  {
 	"name": "End Orb",
-	"unitType": "Sword",
+	"unitType": "Archery",
 	"movement": 60,
-	"strength": 780,
+	"strength": 1,
+	"rangedStrength": 780,
+	"range": 1,
 	"cost": 1,
 	"requiredTech": "Radar",
 	"uniques": [
 		"Self-destructs when attacking",
+		"Unable to capture cities",
 		"Never appears as a Barbarian unit"
 	],
 	"attackSound": "nonmetalhit",
