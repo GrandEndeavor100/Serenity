@@ -1,0 +1,23 @@
+[
+	{
+		"name": "Disarmed",
+		"uniques": [
+			"Cannot attack",
+			"[This Unit] loses the [Disarmed] promotion <after [2] turns>",
+			"[This Unit] loses the [Disarmed] promotion <upon healing>"
+		],
+		"unitTypes": [
+			"Sword",
+			"Archery",
+			"Mounted",
+			"Siege",
+			"Gunpowder",
+			"Armored",
+			"Melee Water",
+			"Ranged Water"
+		],
+		"civilopediaText": [
+			{"text": "Cannot initiate attacks. Wears off after 2 turns or upon healing."}
+		]
+	}
+]
