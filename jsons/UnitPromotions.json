@@ -2,8 +2,7 @@
 	{
 		"name": "Disabled",
 		"uniques": [
-			"Cannot attack",
-	"Timed: [2] turns"
+			"Cannot attack <for [2] turns>"
 		],
 		"unitTypes": [
 			"Sword",
