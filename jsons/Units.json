@@ -97,20 +97,22 @@
                 ]
 },
  {
-
-                "name": "End Orb",
-                "unitType": "Sword",
-                "movement": 60,
-"strength":780,
-                "cost": 1,
-                "requiredTech": "Radar",
-"uniqueName":"TotalDestroyer", 
-"uniques": ["[Target Unit] is destroyed <upon damaging a [Target] unit> <after which this unit is consumed>",   "Never appears as a Barbarian unit"],
-"attackSound": "nonmetalhit",
-        "civilopediaText": [
-                        {"text": "Can destroy totally units."}
-                ]
-},
+	"name": "End Orb",
+	"unitType": "Sword",
+	"movement": 60,
+	"strength": 780,
+	"cost": 1,
+	"requiredTech": "Radar",
+	"uniques": [
+		"Self-destructs when attacking",
+		"Never appears as a Barbarian unit"
+	],
+	"attackSound": "nonmetalhit",
+	"civilopediaText": [
+		{"text": "Can destroy totally units."}
+	]
+}
+,
  {
 
                 "name": "Ascendant",
