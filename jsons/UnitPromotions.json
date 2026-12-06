@@ -2,7 +2,8 @@
 	{
 		"name": "Disabled",
 		"uniques": [
-			"Cannot attack <for [2] turns>"
+			"Cannot attack <for [2] turns>",
+		"Cannot be chosen as a normal promotion"
 		],
 		"unitTypes": [
 			"Sword",
