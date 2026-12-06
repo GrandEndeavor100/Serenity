@@ -131,6 +131,26 @@
         "civilopediaText": [
                         {"text": "Can capture enemy units after destroying it."}
                 ]
+},
+{
+	"name": "Disabler",
+	"unitType": "Archery",
+	"movement": 4,
+	"strength": 10,
+	"rangedStrength": 5,
+	"range": 2,
+	"cost": 50,
+	"requiredTech": "Radar",
+	"uniques": [
+		"[Target Unit] gains the [Disabled] promotion <upon damaging a [All] unit>",
+		"Unable to capture cities",
+		"Never appears as a Barbarian unit"
+	],
+	"attackSound": "nonmetalhit",
+	"civilopediaText": [
+		{"text": "Inflicts the Disabled promotion on hit, preventing the target from attacking for 2 turns or until healed."}
+	]
 }
+
 	
 ]
