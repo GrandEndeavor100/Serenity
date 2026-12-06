@@ -135,10 +135,10 @@
 {
 	"name": "Disabler",
 	"unitType": "Archery",
-	"movement": 60,
+	"movement": 30,
 	"strength": 10,
 	"rangedStrength": 5,
-	"range": 11,
+	"range": 4,
 	"cost": 1,
 	"requiredTech": "Radar",
 	"uniques": [
